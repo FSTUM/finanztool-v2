@@ -24,19 +24,19 @@ repos:
         language: system
         pass_filenames: false
   - repo: https://github.com/paulhfischer/prettier-config
-    rev: v2.3.0
-    hooks:
-      - id: lint
-  - repo: https://github.com/paulhfischer/stylelint-config
     rev: v2.4.0
     hooks:
       - id: lint
+  - repo: https://github.com/paulhfischer/stylelint-config
+    rev: v2.4.1
+    hooks:
+      - id: lint
   - repo: https://github.com/paulhfischer/eslint-config-javascript
-    rev: v2.7.0
+    rev: v2.8.0
     hooks:
       - id: lint
   - repo: https://github.com/PyCQA/isort
-    rev: 10.0.0b3
+    rev: 10.0.0b4
     hooks:
       - id: isort
   - repo: https://github.com/asottile/add-trailing-comma
