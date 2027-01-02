@@ -28,11 +28,11 @@ repos:
     hooks:
       - id: lint
   - repo: https://github.com/paulhfischer/stylelint-config
-    rev: v2.5.0
+    rev: v2.6.0
     hooks:
       - id: lint
   - repo: https://github.com/paulhfischer/eslint-config-javascript
-    rev: v2.9.0
+    rev: v2.10.0
     hooks:
       - id: lint
   - repo: https://github.com/PyCQA/isort
